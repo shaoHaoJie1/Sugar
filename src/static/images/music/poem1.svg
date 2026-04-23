@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <!-- 咏鹅封面 -->
+  <rect x="10" y="10" width="80" height="80" rx="5" fill="#81D4FA"/>
+  <ellipse cx="50" cy="55" rx="25" ry="15" fill="#FFFFFF"/>
+  <circle cx="40" cy="45" r="5" fill="#FF6B6B"/>
+  <path d="M50 35 L50 25" stroke="#FF6B6B" stroke-width="3"/>
+  <text x="30" y="30" font-size="10" fill="#333333">鹅鹅鹅</text>
+  <text x="25" y="85" font-size="12" fill="#333333">咏鹅</text>
+</svg>

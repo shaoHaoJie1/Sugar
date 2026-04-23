@@ -1,0 +1,73 @@
+/**
+ * 小萌豆 - 儿童启蒙游戏APP
+ * 可爱卡通风格样式变量
+ */
+
+/* 主题颜色 - 可爱卡通风格 */
+$color-primary: #FF6B6B;       // 热情红（识字模块）
+$color-secondary: #4ECDC4;     // 清新青（数学模块）
+$color-success: #A8E6CF;       // 薄荷绿（益智模块）
+$color-warning: #FFE66D;       // 活力黄（首页）
+$color-info: #DDA0DD;          // 淡紫粉（音乐模块）
+$color-error: #FF8A80;         // 柔和红（错误提示）
+
+/* 辅助颜色 */
+$color-orange: #FFB347;        // 橙色
+$color-pink: #FFB6C1;          // 粉色
+$color-blue: #87CEEB;          // 天蓝色
+$color-purple: #9B59B6;        // 紫色
+
+/* 文字颜色 */
+$text-primary: #333333;
+$text-secondary: #666666;
+$text-light: #999999;
+$text-white: #FFFFFF;
+$text-dark: #2C2C2C;
+
+/* 背景颜色 */
+$bg-primary: #FFF9E6;          // 温暖米黄
+$bg-white: #FFFFFF;
+$bg-card: #FFFFFF;
+$bg-mask: rgba(0, 0, 0, 0.5);
+
+/* 边框颜色 */
+$border-color: #EEEEEE;
+$border-light: #F5F5F5;
+
+/* 阴影 */
+$shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+$shadow-md: 0 4px 16px rgba(0, 0, 0, 0.12);
+$shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.16);
+
+/* 圆角 - 可爱卡通大圆角 */
+$radius-sm: 8px;
+$radius-md: 16px;
+$radius-lg: 24px;
+$radius-xl: 32px;
+$radius-circle: 50%;
+
+/* 字体大小 */
+$font-xs: 24rpx;
+$font-sm: 28rpx;
+$font-md: 32rpx;
+$font-lg: 36rpx;
+$font-xl: 44rpx;
+$font-xxl: 56rpx;
+
+/* 间距 */
+$spacing-xs: 8rpx;
+$spacing-sm: 16rpx;
+$spacing-md: 24rpx;
+$spacing-lg: 32rpx;
+$spacing-xl: 48rpx;
+
+/* 动画时间 */
+$duration-fast: 0.2s;
+$duration-normal: 0.3s;
+$duration-slow: 0.5s;
+
+/* 模块专属颜色 */
+$module-reading: #FF6B6B;
+$module-math: #4ECDC4;
+$module-puzzle: #A8E6CF;
+$module-music: #DDA0DD;

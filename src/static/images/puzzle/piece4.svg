@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <!-- 拼图碎片4 -->
+  <rect x="0" y="0" width="100" height="100" fill="#FFB74D"/>
+  <path d="M30 70 Q40 80 50 70 Q60 80 70 70" stroke="#333333" stroke-width="3" fill="none"/>
+</svg>

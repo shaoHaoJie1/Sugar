@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="81" height="81" viewBox="0 0 81 81">
+  <!-- 音乐图标 - 音符 灰色 -->
+  <ellipse cx="20" cy="55" rx="10" ry="8" fill="#999999"/>
+  <line x1="30" y1="55" x2="30" y2="20" stroke="#999999" stroke-width="3"/>
+  <path d="M30 20 Q45 25 45 35" stroke="#999999" stroke-width="3" fill="none"/>
+  <ellipse cx="50" cy="50" rx="10" ry="8" fill="#AAAAAA"/>
+  <line x1="60" y1="50" x2="60" y2="15" stroke="#AAAAAA" stroke-width="3"/>
+</svg>

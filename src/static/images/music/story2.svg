@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <!-- 三只小猪封面 -->
+  <rect x="10" y="10" width="80" height="80" rx="5" fill="#FFD93D"/>
+  <ellipse cx="30" cy="45" rx="12" ry="10" fill="#FFB74D"/>
+  <ellipse cx="50" cy="45" rx="12" ry="10" fill="#FFB74D"/>
+  <ellipse cx="70" cy="45" rx="12" ry="10" fill="#FFB74D"/>
+  <rect x="20" y="60" width="15" height="20" fill="#8D6E63"/>
+  <rect x="40" y="60" width="15" height="20" fill="#78909C"/>
+  <rect x="60" y="60" width="15" height="20" fill="#E8F5E9"/>
+  <text x="25" y="85" font-size="12" fill="#333333">三只小猪</text>
+</svg>

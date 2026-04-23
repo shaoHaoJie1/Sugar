@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="81" height="81" viewBox="0 0 81 81">
+  <!-- 益智图标 - 拼图 红色选中 -->
+  <rect x="10" y="10" width="30" height="30" rx="5" fill="#FF6B6B"/>
+  <rect x="40" y="10" width="30" height="30" rx="5" fill="#FF8B8B"/>
+  <rect x="10" y="40" width="30" height="30" rx="5" fill="#FF9B9B"/>
+  <rect x="40" y="40" width="30" height="30" rx="5" fill="#FF6B6B"/>
+</svg>

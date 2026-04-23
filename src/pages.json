@@ -1,0 +1,136 @@
+{
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "Sugar",
+        "navigationBarBackgroundColor": "#FFE66D",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/reading/index",
+      "style": {
+        "navigationBarTitleText": "识字认字",
+        "navigationBarBackgroundColor": "#FF6B6B",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/math/index",
+      "style": {
+        "navigationBarTitleText": "数学启蒙",
+        "navigationBarBackgroundColor": "#4ECDC4",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/puzzle/index",
+      "style": {
+        "navigationBarTitleText": "益智游戏",
+        "navigationBarBackgroundColor": "#A8E6CF",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/music/index",
+      "style": {
+        "navigationBarTitleText": "音乐动画",
+        "navigationBarBackgroundColor": "#DDA0DD",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/reading/learn",
+      "style": {
+        "navigationBarTitleText": "学习汉字",
+        "navigationBarBackgroundColor": "#FF6B6B",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/math/numbers",
+      "style": {
+        "navigationBarTitleText": "数字认知",
+        "navigationBarBackgroundColor": "#4ECDC4",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/math/addition",
+      "style": {
+        "navigationBarTitleText": "加减运算",
+        "navigationBarBackgroundColor": "#4ECDC4",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/puzzle/jigsaw",
+      "style": {
+        "navigationBarTitleText": "拼图游戏",
+        "navigationBarBackgroundColor": "#A8E6CF",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/puzzle/difference",
+      "style": {
+        "navigationBarTitleText": "找不同",
+        "navigationBarBackgroundColor": "#A8E6CF",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/music/player",
+      "style": {
+        "navigationBarTitleText": "儿歌播放",
+        "navigationBarBackgroundColor": "#DDA0DD",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "Sugar",
+    "navigationBarBackgroundColor": "#FFE66D",
+    "backgroundColor": "#FFF9E6"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#FF6B6B",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home-active.png"
+      },
+      {
+        "pagePath": "pages/reading/index",
+        "text": "识字",
+        "iconPath": "static/tabbar/reading.png",
+        "selectedIconPath": "static/tabbar/reading-active.png"
+      },
+      {
+        "pagePath": "pages/math/index",
+        "text": "数学",
+        "iconPath": "static/tabbar/math.png",
+        "selectedIconPath": "static/tabbar/math-active.png"
+      },
+      {
+        "pagePath": "pages/puzzle/index",
+        "text": "益智",
+        "iconPath": "static/tabbar/puzzle.png",
+        "selectedIconPath": "static/tabbar/puzzle-active.png"
+      },
+      {
+        "pagePath": "pages/music/index",
+        "text": "音乐",
+        "iconPath": "static/tabbar/music.png",
+        "selectedIconPath": "static/tabbar/music-active.png"
+      }
+    ]
+  }
+}
