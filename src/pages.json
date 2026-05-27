@@ -65,6 +65,22 @@
       }
     },
     {
+      "path": "pages/math/compare",
+      "style": {
+        "navigationBarTitleText": "大小比较",
+        "navigationBarBackgroundColor": "#4ECDC4",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/math/shape",
+      "style": {
+        "navigationBarTitleText": "图形认知",
+        "navigationBarBackgroundColor": "#4ECDC4",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
       "path": "pages/puzzle/jigsaw",
       "style": {
         "navigationBarTitleText": "拼图游戏",
@@ -76,6 +92,22 @@
       "path": "pages/puzzle/difference",
       "style": {
         "navigationBarTitleText": "找不同",
+        "navigationBarBackgroundColor": "#A8E6CF",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/puzzle/memory",
+      "style": {
+        "navigationBarTitleText": "记忆配对",
+        "navigationBarBackgroundColor": "#A8E6CF",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/puzzle/coloring",
+      "style": {
+        "navigationBarTitleText": "涂色画板",
         "navigationBarBackgroundColor": "#A8E6CF",
         "navigationBarTextStyle": "black"
       }

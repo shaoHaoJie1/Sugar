@@ -66,11 +66,11 @@ function goDifference() {
 }
 
 function goMemory() {
-  uni.showToast({ title: '即将上线', icon: 'none' })
+  uni.navigateTo({ url: '/pages/puzzle/memory' })
 }
 
 function goColoring() {
-  uni.showToast({ title: '即将上线', icon: 'none' })
+  uni.navigateTo({ url: '/pages/puzzle/coloring' })
 }
 </script>
 

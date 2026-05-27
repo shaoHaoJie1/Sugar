@@ -99,11 +99,11 @@ function goAddition() {
 }
 
 function goCompare() {
-  uni.showToast({ title: '即将上线', icon: 'none' })
+  uni.navigateTo({ url: '/pages/math/compare' })
 }
 
 function goShape() {
-  uni.showToast({ title: '即将上线', icon: 'none' })
+  uni.navigateTo({ url: '/pages/math/shape' })
 }
 
 function startChallenge() {
